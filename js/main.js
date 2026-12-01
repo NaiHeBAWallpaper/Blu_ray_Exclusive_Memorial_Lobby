@@ -15,7 +15,7 @@ let positionX = 0;
 let positionY = 0;
 let targetFps = 60;
 let bgmfile = './assets/audio/Shooting Stars.flac';
-let bgmvolume = 0;
+let bgmvolume = 0.2;
 let bgm;
 let bufferColor = [0.3, 0.3, 0.3];
 
@@ -63,7 +63,7 @@ const CHARACTERS = ['Ayane', 'Hoshino', 'Nonomi', 'Serika', 'Shiroko'];
 const RANDOM_CHARACTER = 'Random';
 let character = CHARACTERS[0];
 let characterSetting = null;
-let modelResolution = '8k';
+let modelResolution = '2k';
 
 let assetsRequested = false;
 let loadLoopRunning = false;
