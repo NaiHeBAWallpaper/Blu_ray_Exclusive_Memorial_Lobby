@@ -1,3 +1,5 @@
+![Blu-ray exclusive Memorial Lobby wallpaper preview](assets/loading-Hoshino.jpg)
+
 # Blu-ray exclusive Memorial Lobby
 
 A Blue Archive web wallpaper for Wallpaper Engine.
